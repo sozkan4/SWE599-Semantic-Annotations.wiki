@@ -1,4 +1,4 @@
-Welcome to the SWE599-Semantic-Annotations wiki!
+## Welcome to the SWE599-Semantic-Annotations wiki!
 
 The annotation app aims to enhance the utility of documents, specifically movies, by allowing users to create semantic annotations. These annotations add context and additional information to the movies, making them more meaningful and useful for users.The annotation app aims to enhance the utility of documents, specifically movies, by allowing users to create semantic annotations. These annotations add context and additional information to the movies, making them more meaningful and useful for users.
 
