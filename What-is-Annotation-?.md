@@ -1,3 +1,19 @@
+**Annotation** is a feature that allows users to add comments or additional information to online content such as photos, documents, products, or comments. It enables users to provide context, insights, or opinions related to the content they are annotating. Annotations can be hosted within the same website or by external parties, providing a collaborative and interactive layer on top of the original content.
+
+In CineNote Web Annotation Data Model will be used as standart. Basic annotation model shown below;
+
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno1",
+  "type": "Annotation",
+  "body": "http://example.org/post1",
+  "target": "http://example.com/page1"
+}
+
+The standart parts of the annotations given below ( W3C )
+
+![image](https://github.com/sozkan4/SWE599-Semantic-Annotations/assets/35579090/7fee6f1b-86a0-416f-a133-bb5a0ca708a0)
+
 **Semantic annotation** is a process of adding metadata or descriptive information to textual or multimedia content to enhance its meaning and facilitate better understanding and retrieval. It involves attaching semantic labels, tags, or annotations to specific parts of the content, such as entities, concepts, relationships, or events, thereby adding valuable context and knowledge to the original data.
 
 Semantic annotations provide a deeper level of understanding by associating structured information with unstructured content. These annotations enable machines and software systems to interpret and process the content more effectively, leading to improved search, analysis, and knowledge discovery.
