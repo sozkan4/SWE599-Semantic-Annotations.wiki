@@ -26,3 +26,8 @@ Semantic annotations provide a deeper level of understanding by associating stru
 In the context of the movie annotation app, semantic annotations provide a way to enrich movie information with additional metadata, such as genre, director, actors, release date, and more. These annotations enhance the searchability and discoverability of movies, enable advanced filtering and recommendation systems, and support collaborative information sharing and exploration.
 
 By leveraging semantic annotations, the movie annotation app empowers users to delve deeper into the movie data, gain insights, and make meaningful connections between different movies based on shared attributes or relationships. It brings a semantic layer to the content, enabling a more intelligent and interactive movie browsing experience.
+
+## Resources;
+
+[W3C Web Annotation Data Model](https://www.w3.org/TR/annotation-model/#:~:text=An%20Annotation%20is%20a%20rooted,have%201%20or%20more%20Targets)
+
