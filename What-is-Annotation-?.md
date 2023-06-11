@@ -11,6 +11,10 @@ In CineNote Web Annotation Data Model will be used as standart. Basic annotation
 ```
 
 
+![Screen Shot 2023-06-11 at 11 46 25](https://github.com/sozkan4/SWE599-Semantic-Annotations/assets/35579090/dfcc693c-062d-4d8d-a0dd-c9e3dfcd046f)
+
+
+
 The standart parts of the annotations given below ( W3C )
 
 ![image](https://github.com/sozkan4/SWE599-Semantic-Annotations/assets/35579090/7fee6f1b-86a0-416f-a133-bb5a0ca708a0)
