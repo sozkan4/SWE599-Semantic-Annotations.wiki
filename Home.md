@@ -6,12 +6,12 @@ The annotation app is built using the Django web framework and Python programmin
 
 The annotation server is a valuable addition to the CineNote annotation app. It
 provides a number of benefits, including:
-Increased scalability: The annotation server can be scaled independently of the
+* * * Increased scalability: The annotation server can be scaled independently of the
 application server, which allows the application to handle more users and annotations
 without any performance degradation.
-Improved security: The annotation server can be isolated from the application
+* * * Improved security: The annotation server can be isolated from the application
 server, which makes it more difficult for attackers to exploit security vulnerabilities.
-Increased flexibility: The annotation server can be customized to meet the specific
+* * * Increased flexibility: The annotation server can be customized to meet the specific
 needs of the application, which allows for more flexibility and innovation.
 Annotations are stored in a format compliant with the W3C Web Annotation
 Data Model. This will ensure compatibility and interoperability with other systems
