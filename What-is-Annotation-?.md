@@ -2,13 +2,14 @@
 
 In CineNote Web Annotation Data Model will be used as standart. Basic annotation model shown below;
 
-`{`
+```
   `"@context": "http://www.w3.org/ns/anno.jsonld",`
   `"id": "http://example.org/anno1",`
   `"type": "Annotation",`
   `"body": "http://example.org/post1",`
   `"target": "http://example.com/page1"`
-`}`
+```
+
 
 The standart parts of the annotations given below ( W3C )
 
